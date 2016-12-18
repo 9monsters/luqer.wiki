@@ -1,0 +1,1 @@
+[Blog](http://blog.javed.win/)
